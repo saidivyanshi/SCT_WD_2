@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, sans-serif;
+}
+
+/* Stopwatch card */
+.stopwatch-card {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Timer display */
+.timer-display {
+    font-family: "Courier New", monospace;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #212529;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Lap section */
+.lap-section {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Table */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Lap number */
+.lap-number {
+    font-weight: bold;
+}
+
+/* Keyboard shortcut area */
+.keyboard-info {
+    border-top: 1px solid #dee2e6;
+    padding-top: 15px;
+}
+
+/* Mobile styling */
+@media (max-width: 576px) {
+
+    .stopwatch-card {
+        padding: 20px !important;
+        border-radius: 18px;
+    }
+
+    .timer-display {
+        font-size: 2.3rem;
+        letter-spacing: 1px;
+    }
+
+    .btn {
+        min-width: 100px;
+    }
+
+    .keyboard-info {
+        font-size: 12px;
+    }
+}
